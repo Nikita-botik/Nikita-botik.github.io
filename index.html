@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Портфоліо розробника: C#, Python, автоматизація, API та веброзробка.">
+  <meta name="theme-color" content="#10131b">
+  <title>Dev Portfolio — Розробник програмного забезпечення</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">До основного вмісту</a>
+  <header class="header">
+    <div class="wrap nav">
+      <a class="logo" href="#home" aria-label="На головну"><span class="logo-icon">&lt;/&gt;</span><span id="brand">dev<span class="accent">.</span>portfolio</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+      <nav class="nav-links" id="nav-links" aria-label="Основна навігація">
+        <a href="#projects" data-i18n="navProjects">Проєкти</a><a href="#services" data-i18n="navServices">Послуги</a><a href="#about" data-i18n="navAbout">Про мене</a>
+        <a href="#contact" class="nav-contact" data-i18n="navContact">Контакт <span aria-hidden="true">↗</span></a>
+      </nav>
+      <button class="lang" id="lang-toggle" aria-label="Switch language to English">EN</button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span><span data-i18n="heroKicker">SOFTWARE DEVELOPER / PORTFOLIO</span></div>
+        <h1 data-i18n="heroTitle">Створюю код.<br>Вирішую <span class="accent">задачі.</span></h1>
+        <p class="hero-description" data-i18n="heroDescription">Розробляю програми, Telegram-ботів, вебінтерфейси та інструменти автоматизації. Перетворюю ідеї на робочі рішення.</p>
+        <div class="actions"><a href="#projects" class="btn primary" data-i18n="viewProjects">Переглянути проєкти <span aria-hidden="true">↘</span></a><a href="#contact" class="btn secondary" data-i18n="getInTouch">Зв'язатися <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-stack"><span class="muted" data-i18n="stackLabel">МІЙ СТЕК</span><div class="tags"><span>C#</span><span>Python</span><span>Java</span><span>JavaScript</span><span>.NET</span></div></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-glow"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="terminal"><div class="terminal-top"><div class="dots"><i></i><i></i><i></i></div><span>developer.cs</span><span> C# </span></div>
+          <div class="terminal-code"><div><em>01</em><span class="purple">using</span> System;</div><div><em>02</em></div><div><em>03</em><span class="purple">public class</span> <span class="aqua">Developer</span></div><div><em>04</em>{</div><div><em>05</em>  <span class="purple">string</span> focus =</div><div><em>06</em>    <span class="green">"Solve problems"</span>;</div><div><em>07</em></div><div><em>08</em>  <span class="purple">void</span> <span class="blue">Build</span>() =&gt;</div><div><em>09</em>    Console.<span class="blue">WriteLine</span>(</div><div><em>10</em>      <span class="green">"Ideas into code"</span>);</div><div><em>11</em>}</div></div>
+          <div class="terminal-bottom"><span><b>●</b> developer mode</span><span>UTF-8&nbsp; · &nbsp;C#</span></div>
+        </div><div class="float-label float-top"><span>✦</span> API / BACKEND</div><div class="float-label float-bottom"><span>✓</span> BUILD SUCCESS</div>
+      </div>
+    </section>
+    <section class="section wrap" id="projects">
+      <div class="section-heading"><div><div class="eyebrow section-kicker">01 / <span data-i18n="projectsKicker">ПОРТФОЛІО</span></div><h2 data-i18n="projectsTitle">Вибрані проєкти<span class="accent">.</span></h2><p data-i18n="projectsDescription">Власні та навчальні розробки, що демонструють мої навички на практиці.</p></div><span class="section-index">01 — 03</span></div>
+      <div class="project-grid" id="project-grid"></div>
+    </section>
+    <section class="section wrap" id="services">
+      <div class="section-heading"><div><div class="eyebrow section-kicker">02 / <span data-i18n="servicesKicker">ПОСЛУГИ</span></div><h2 data-i18n="servicesTitle">Чим можу допомогти<span class="accent">.</span></h2><p data-i18n="servicesDescription">Невеликі проєкти з чіткими вимогами та зрозумілим результатом.</p></div></div>
+      <div class="service-grid" id="service-grid"></div>
+    </section>
+    <section class="section wrap about" id="about">
+      <div><div class="eyebrow section-kicker">03 / <span data-i18n="aboutKicker">ПРО МЕНЕ</span></div><h2 data-i18n="aboutTitle">Мій підхід<span class="accent">.</span></h2><p class="about-text" data-i18n="aboutText">Я розробник-початківець, який любить створювати практичні програми, працювати з API, базами даних та автоматизацією. Мені важливо, щоб код не просто працював, а вирішував конкретну проблему.</p></div>
+      <div class="skills-panel"><div class="panel-head"><span data-i18n="skillsTitle">Технології</span><span class="mono accent">[ TECH STACK ]</span></div><div class="skill-row"><span>Backend / Desktop</span><span>C# · .NET · Python · Java</span></div><div class="skill-row"><span>Frontend</span><span>HTML · CSS · JavaScript</span></div><div class="skill-row"><span>Data / Integration</span><span>REST API · JSON · Firebase</span></div><div class="skill-row"><span>Tools</span><span>Git · GitHub · Unity</span></div></div>
+    </section>
+    <section class="section wrap" id="contact"><div class="contact-panel"><div><div class="eyebrow section-kicker">04 / <span data-i18n="contactKicker">КОНТАКТ</span></div><h2 data-i18n="contactTitle">Є ідея для проєкту<span class="accent">?</span></h2><p data-i18n="contactDescription">Розкажіть про задачу, яку потрібно вирішити.</p></div><div class="contact-actions" id="contact-actions"></div></div></section>
+  </main>
+  <footer class="wrap footer"><span><span class="accent">&lt;/&gt;</span> <span id="footer-brand">dev.portfolio</span> · <span id="year">2026</span></span><a href="#home" data-i18n="backTop">На початок ↑</a></footer>
+  <dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><button class="close-dialog" id="close-dialog" aria-label="Закрити">×</button><div class="eyebrow" id="dialog-kicker"></div><h2 id="dialog-title"></h2><p id="dialog-desc"></p><div class="tags" id="dialog-tags"></div><h3 id="dialog-features-title"></h3><ul id="dialog-features"></ul><div id="dialog-link"></div></div></dialog>
+</body>
+</html>
